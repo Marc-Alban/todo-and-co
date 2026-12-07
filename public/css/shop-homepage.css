@@ -52,3 +52,49 @@ body {
 footer {
     margin: 50px 0;
 }
+
+/* ---- Design refinements ---- */
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 600;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(33, 150, 243, 0.35);
+    outline-offset: 2px;
+}
+
+.thumbnail {
+    height: 100%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.15s ease-in-out;
+}
+
+.thumbnail:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.thumbnail .caption h4 a {
+    color: #337ab7;
+}
+
+.thumbnail .caption h4 a:hover {
+    color: #23527c;
+    text-decoration: none;
+}
+
+.thumbnail > div:last-child {
+    padding: 0 15px 15px;
+}
+
+.navbar-brand img {
+    vertical-align: top;
+    margin-right: 6px;
+}
